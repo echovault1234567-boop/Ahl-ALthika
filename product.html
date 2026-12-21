@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ahl Althika</title>
+<link rel="icon" href="./images/logo.svg" type="image/svg+xml">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("althika_theme")==="light"?"light":"dark")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-page="product">
+<header id="site-header"></header>
+<main>
+<div class="product">
+<div class="gal"><div class="pd-top"><a class="btn-ico" id="p-back" href="./brands.html" data-i18n-aria="back"><i class="fa-solid fa-arrow-left flip"></i></a><button class="btn-ico" type="button" data-open-drawer data-i18n-aria="openMenu"><i class="fa-solid fa-ellipsis-vertical"></i></button></div>
+<img id="p-img" alt=""><button class="gal-btn prev" id="p-prev" type="button" hidden>&lsaquo;</button><button class="gal-btn next" id="p-next" type="button" hidden>&rsaquo;</button></div>
+<div class="p-info">
+<a class="back back-desk" id="p-back2" href="./brands.html"><i class="fa-solid fa-arrow-left flip"></i><span data-i18n="back"></span></a>
+<p class="kicker" id="p-kicker"></p>
+<div class="p-top"><h1 id="p-name"></h1><button class="heart-btn static" id="p-fav" type="button"></button></div>
+<p class="p-desc" id="p-desc"></p>
+<p class="p-label" id="p-size-label" data-i18n="size"></p><div class="chips" id="p-sizes"></div>
+<div class="p-buy"><div><div class="p-price" id="p-price"></div><div class="p-total" id="p-total"></div></div>
+<div class="stepper"><button id="p-minus" type="button" aria-label="-">&minus;</button><output id="p-qty">1</output><button id="p-plus" type="button" aria-label="+">+</button></div></div>
+<div class="p-actions"><button class="btn block" id="p-add" type="button"><i class="fa-solid fa-bag-shopping"></i><span data-i18n="addToBag"></span></button>
+<button class="btn btn--wa block" id="p-wa" type="button"><i class="fa-brands fa-whatsapp"></i><span data-i18n="orderWhatsapp"></span></button></div>
+<p class="ok" id="p-msg"></p>
+</div></div>
+<section class="section wrap" id="more-sec" hidden><div class="section-head"><h2 class="section-title" id="more-title"></h2></div><div class="pgrid" id="more-grid"></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="./js/brand.js"></script>
+<script src="./js/core.js"></script>
+</body>
+</html>

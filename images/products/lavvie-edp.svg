@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<radialGradient id="bg" cx=".72" cy=".38" r=".8"><stop offset="0" stop-color="#c0509c" stop-opacity=".9"/><stop offset=".5" stop-color="#4c1c58"/><stop offset="1" stop-color="#120a1c"/></radialGradient>
+<radialGradient id="warm" cx=".02" cy=".6" r=".55"><stop offset="0" stop-color="#e09a35" stop-opacity=".6"/><stop offset="1" stop-color="#e09a35" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#2a1626"/><stop offset=".18" stop-color="#6a3b4a"/><stop offset=".45" stop-color="#2a1a2a"/><stop offset="1" stop-color="#110a16"/></linearGradient>
+<linearGradient id="liquid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d2234"/><stop offset=".5" stop-color="#1c1022"/><stop offset="1" stop-color="#0e0814"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dfa4"/><stop offset=".5" stop-color="#c39640"/><stop offset="1" stop-color="#7d5a22"/></linearGradient>
+<linearGradient id="ped" x1="0" x2="1"><stop offset="0" stop-color="#c9a15a"/><stop offset=".12" stop-color="#7d5a22"/><stop offset=".14" stop-color="#0d0812"/><stop offset="1" stop-color="#050309"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#bg)"/>
+<rect width="800" height="1000" fill="url(#warm)"/>
+<g opacity=".05"><circle cx="620" cy="220" r="160" fill="#fff"/><circle cx="700" cy="330" r="60" fill="#fff"/></g>
+<polygon points="150,740 650,740 650,1000 150,1000" fill="url(#ped)"/>
+<polygon points="150,740 650,740 676,716 176,716" fill="url(#gold)" opacity=".85"/>
+<ellipse cx="400" cy="742" rx="190" ry="14" fill="#000" opacity=".5"/>
+<rect x="325" y="345" width="150" height="395" rx="16" fill="url(#glass)"/>
+<rect x="339" y="361" width="122" height="365" rx="6" fill="url(#liquid)" opacity=".95"/>
+<rect x="351" y="373" width="14" height="335" rx="7" fill="#fff" fill-opacity=".16"/>
+<rect x="435" y="385" width="8" height="305" rx="4" fill="#fff" fill-opacity=".07"/>
+<rect x="358.0" y="510.9" width="84.00000000000001" height="79.0" rx="4" fill="none" stroke="#e3c27e" stroke-opacity=".5" stroke-width="2"/>
+<text x="400.0" y="559.4" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="5" fill="#e3c27e" fill-opacity=".9">EDP</text>
+<rect x="340" y="319" width="120" height="30" rx="6" fill="url(#gold)"/>
+<rect x="350" y="215" width="100" height="108" rx="10" fill="#0a0710"/>
+<rect x="350" y="215" width="100" height="14" rx="7" fill="url(#gold)"/>
+<rect x="364" y="239" width="10" height="54" fill="#fff" fill-opacity=".1"/>
+<rect width="800" height="1000" fill="url(#shade)"/>
+</svg>

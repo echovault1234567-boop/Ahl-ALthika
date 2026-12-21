@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ahl Althika</title>
+<link rel="icon" href="./images/logo.svg" type="image/svg+xml">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("althika_theme")==="light"?"light":"dark")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-page="home">
+<header id="site-header"></header>
+<main>
+<section class="hero"><div class="hero-bg" id="hero-bg"></div><div class="wrap"><h1 id="hero-title"></h1><p id="hero-sub"></p></div></section>
+<section class="wrap"><label class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="q" type="search" data-i18n-placeholder="searchPh" autocomplete="off"><button class="mic" id="mic" type="button" hidden data-i18n-aria="searchVoice"><i class="fa-solid fa-microphone"></i></button></label></section>
+<section class="section wrap" id="search-box" hidden><div class="pgrid" id="search-grid"></div><p class="muted center" id="search-empty" hidden data-i18n="searchEmpty"></p></section>
+<div id="home-main">
+<section class="section wrap"><div class="section-head"><h2 class="section-title center" data-i18n="mainBrands"></h2></div><div class="brands-grid" id="home-brands"></div></section>
+<section class="section wrap" id="trend-sec" hidden><div class="trend" id="trend"><div class="trend-track" id="trend-track"></div><div class="dots" id="trend-dots"></div></div></section>
+<section class="section wrap" id="feat-sec" hidden><div class="section-head"><h2 class="section-title" data-i18n="featured"></h2><a class="link-more" href="./brands.html" data-i18n="viewAll"></a></div><div class="pgrid" id="home-featured"></div></section>
+</div>
+</main>
+<footer id="site-footer"></footer>
+<script src="./js/brand.js"></script>
+<script src="./js/core.js"></script>
+</body>
+</html>
